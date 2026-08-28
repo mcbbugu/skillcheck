@@ -1,0 +1,25 @@
+{
+  "name": "skillcheck",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Lint Agent Skills SKILL.md files against the spec before you ship them.",
+  "author": "mcbbugu",
+  "bin": { "skillcheck": "dist/cli.js" },
+  "files": ["dist", "demo"],
+  "engines": { "node": ">=20" },
+  "keywords": ["cli", "agent-skills", "cursor", "lint", "skill.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/mcbbugu/skillcheck.git" },
+  "homepage": "https://github.com/mcbbugu/skillcheck#readme",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/check.test.ts",
+    "start": "tsx src/cli.ts",
+    "prepare": "tsc"
+  }
+}
